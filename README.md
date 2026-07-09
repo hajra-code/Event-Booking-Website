@@ -27,7 +27,7 @@ A responsive Event Booking Website built using **HTML, CSS, and JavaScript**. Th
 
 ## Live Demo
 
-🌐 https://hajra-code.github.io/event-booking-website/
+🌐 https://hajra-code.github.io/Event-Booking-Website/
 
 ---
 
