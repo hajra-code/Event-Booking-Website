@@ -44,23 +44,23 @@ A responsive Event Booking Website built using **HTML, CSS, and JavaScript**. Th
 
 ### Homepage
 
-![Homepage](screenshots/homepage.png)
+![Homepage](homepage.png)
 
 ### Events Section
 
-![Events](screenshots/events.png)
+![Events](events.png)
 
 ### Booking Form
 
-![Booking Form](screenshots/booking-form.png)
+![Booking Form](booking-form.png)
 
 ### Booking Confirmation
 
-![Confirmation](screenshots/booking-success.png)
+![Confirmation](booking-success.png)
 
 ### Contact
 
-![Contact](screenshots/contact.png)
+![Contact](contact.png)
 
 ---
 
